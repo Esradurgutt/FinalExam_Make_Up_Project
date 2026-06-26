@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="utf-8"?>
+<SourceFileCollection xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+  <Profile>Reach</Profile>
+  <Platform>DesktopGL</Platform>
+  <Config />
+  <SourceFiles>
+    <File>c:/Users/esrad/Desktop/FinalExam_Make_Up_Project/TheWarioHop/Content/Enemy1.png</File>
+    <File>c:/Users/esrad/Desktop/FinalExam_Make_Up_Project/TheWarioHop/Content/Enemy2.png</File>
+    <File>c:/Users/esrad/Desktop/FinalExam_Make_Up_Project/TheWarioHop/Content/Enemy3.png</File>
+    <File>c:/Users/esrad/Desktop/FinalExam_Make_Up_Project/TheWarioHop/Content/game_music.mp3</File>
+    <File>c:/Users/esrad/Desktop/FinalExam_Make_Up_Project/TheWarioHop/Content/GameFont .spritefont</File>
+    <File>c:/Users/esrad/Desktop/FinalExam_Make_Up_Project/TheWarioHop/Content/Money.png</File>
+    <File>c:/Users/esrad/Desktop/FinalExam_Make_Up_Project/TheWarioHop/Content/ParallaxLayer/Layer_0000_9.png</File>
+    <File>c:/Users/esrad/Desktop/FinalExam_Make_Up_Project/TheWarioHop/Content/ParallaxLayer/Layer_0001_8.png</File>
+    <File>c:/Users/esrad/Desktop/FinalExam_Make_Up_Project/TheWarioHop/Content/ParallaxLayer/Layer_0002_7.png</File>
+    <File>c:/Users/esrad/Desktop/FinalExam_Make_Up_Project/TheWarioHop/Content/ParallaxLayer/Layer_0003_6.png</File>
+    <File>c:/Users/esrad/Desktop/FinalExam_Make_Up_Project/TheWarioHop/Content/ParallaxLayer/Layer_0004_Lights.png</File>
+    <File>c:/Users/esrad/Desktop/FinalExam_Make_Up_Project/TheWarioHop/Content/ParallaxLayer/Layer_0005_5.png</File>
+    <File>c:/Users/esrad/Desktop/FinalExam_Make_Up_Project/TheWarioHop/Content/ParallaxLayer/Layer_0006_4.png</File>
+    <File>c:/Users/esrad/Desktop/FinalExam_Make_Up_Project/TheWarioHop/Content/ParallaxLayer/Layer_0007_Lights.png</File>
+    <File>c:/Users/esrad/Desktop/FinalExam_Make_Up_Project/TheWarioHop/Content/ParallaxLayer/Layer_0008_3.png</File>
+    <File>c:/Users/esrad/Desktop/FinalExam_Make_Up_Project/TheWarioHop/Content/ParallaxLayer/Layer_0009_2.png</File>
+    <File>c:/Users/esrad/Desktop/FinalExam_Make_Up_Project/TheWarioHop/Content/ParallaxLayer/Layer_0010_1.png</File>
+    <File>c:/Users/esrad/Desktop/FinalExam_Make_Up_Project/TheWarioHop/Content/ParallaxLayer/Layer_0011_0.png</File>
+    <File>c:/Users/esrad/Desktop/FinalExam_Make_Up_Project/TheWarioHop/Content/space_jump.wav</File>
+    <File>c:/Users/esrad/Desktop/FinalExam_Make_Up_Project/TheWarioHop/Content/wario_walk.png</File>
+    <File>c:/Users/esrad/Desktop/FinalExam_Make_Up_Project/TheWarioHop/Content/Wheel.png</File>
+  </SourceFiles>
+  <DestFiles>
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File>GameFont.spritefont</File>
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+  </DestFiles>
+</SourceFileCollection>

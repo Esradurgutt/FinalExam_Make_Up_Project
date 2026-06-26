@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<PipelineBuildEvent xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+  <SourceFile>c:/Users/esrad/Desktop/FinalExam_Make_Up_Project/TheWarioHop/Content/space_jump.wav</SourceFile>
+  <SourceTime>2026-06-26T04:10:08.3891474+03:00</SourceTime>
+  <DestFile>c:/Users/esrad/Desktop/FinalExam_Make_Up_Project/TheWarioHop/Content/bin/DesktopGL/space_jump.xnb</DestFile>
+  <DestTime>2026-06-26T04:20:17.3315417+03:00</DestTime>
+  <Importer>WavImporter</Importer>
+  <ImporterTime>2025-10-20T17:25:32+03:00</ImporterTime>
+  <Processor>SoundEffectProcessor</Processor>
+  <ProcessorTime>2025-10-20T17:25:32+03:00</ProcessorTime>
+  <Parameters>
+    <Key>Quality</Key>
+    <Value>Best</Value>
+  </Parameters>
+  <Dependencies />
+  <BuildAsset />
+  <BuildOutput />
+</PipelineBuildEvent>
