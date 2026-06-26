@@ -5,20 +5,20 @@ namespace TheWarioHop;
 
 public class Enemy
 {
-    public Texture2D Texture;
-    public Vector2 Position;
-    public float Speed;
-    public SpriteEffects Effect;
-    public bool HasPassed = false;
+    public Texture2D Texture { get; private set; }
+    public Vector2 Position { get; private set; }
+    public float Speed { get; private set; }
+    public SpriteEffects Effect { get; private set; }
+    public bool HasPassed { get; set; } = false;
 
     private int _frameCount;
     private float _frameTime;
     private float _timeTimer;
     private int _currentFrame;
 
-    public float Scale = 2.5f;
+    public float Scale { get; private set; } = 2.5f;
     
-    public int Hitbox_AsagiKaydir = 0; 
+    public int Hitbox_AsagiKaydir { get; set; } = 0; 
 
     public Enemy(Texture2D texture, int frameCount, Vector2 startPosition, float speed, float frameTime, SpriteEffects effect)
     {
@@ -35,7 +35,7 @@ public class Enemy
     public void Update(GameTime gameTime)
     {
         float deltaTime = (float)gameTime.ElapsedGameTime.TotalSeconds;
-        Position.X += Speed * deltaTime; 
+        Position = new Vector2(Position.X + Speed * deltaTime, Position.Y); 
         
         _timeTimer += deltaTime;
         if (_timeTimer >= _frameTime)

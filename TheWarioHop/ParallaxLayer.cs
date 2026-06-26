@@ -5,29 +5,25 @@ namespace TheWarioHop;
 
 public class ParallaxLayer
 {
-    public Texture2D Texture;
-    public float Speed;
-    
+    private readonly Texture2D _texture;
+    private readonly float _speed;
+    private readonly float _scale;
     private float _positionX;
-    private float _scale;
 
     public ParallaxLayer(Texture2D texture, float speed, float scale = 1f)
     {
-        Texture = texture;
-        Speed = speed;
+        _texture = texture;
+        _speed = speed;
         _scale = scale;
-        
         _positionX = 0;
     }
 
     public void Update(GameTime gameTime)
     {
         float deltaTime = (float)gameTime.ElapsedGameTime.TotalSeconds;
+        _positionX += _speed * deltaTime;
 
-        _positionX += Speed * deltaTime;
-
-        float scaledWidth = Texture.Width * _scale;
-
+        float scaledWidth = _texture.Width * _scale;
         if (_positionX >= scaledWidth)
         {
             _positionX -= scaledWidth;
@@ -36,12 +32,12 @@ public class ParallaxLayer
 
     public void Draw(SpriteBatch spriteBatch, float yPosition = 0)
     {
-        float scaledWidth = Texture.Width * _scale;
+        float scaledWidth = _texture.Width * _scale;
 
         for (int i = -1; i < 4; i++) 
         {
             spriteBatch.Draw(
-                Texture, 
+                _texture, 
                 new Vector2(_positionX + (i * scaledWidth), yPosition), 
                 null, 
                 Color.White, 

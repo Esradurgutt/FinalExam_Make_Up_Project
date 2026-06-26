@@ -16,7 +16,7 @@ public class Animation
     public Animation(Texture2D texture, int frameCount, float frameTime)
     {
         FrameCount = frameCount;
-        this.FrameTime = frameTime;
+        FrameTime = frameTime;
         
         FrameWidth = texture.Width / frameCount;
         FrameHeight = texture.Height;
@@ -32,17 +32,9 @@ public class Animation
         if (_timer >= FrameTime)
         {
             _timer = 0f;
-            CurrentFrame++;
-
-            if (CurrentFrame >= FrameCount)
-            {
-                CurrentFrame = 0;
-            }
+            CurrentFrame = (CurrentFrame + 1) % FrameCount;
         }
     }
 
-    public Rectangle CurrentSourceRect 
-    {
-        get { return new Rectangle(CurrentFrame * FrameWidth, 0, FrameWidth, FrameHeight); }
-    }
+    public Rectangle CurrentSourceRect => new Rectangle(CurrentFrame * FrameWidth, 0, FrameWidth, FrameHeight);
 }

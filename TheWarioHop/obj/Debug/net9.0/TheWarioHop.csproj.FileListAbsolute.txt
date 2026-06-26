@@ -54,3 +54,4 @@ c:\Users\esrad\Desktop\FinalExam_Make_Up_Project\TheWarioHop\bin\Debug\net9.0\Co
 c:\Users\esrad\Desktop\FinalExam_Make_Up_Project\TheWarioHop\bin\Debug\net9.0\Content\game_music.ogg
 c:\Users\esrad\Desktop\FinalExam_Make_Up_Project\TheWarioHop\bin\Debug\net9.0\Content\game_music.xnb
 c:\Users\esrad\Desktop\FinalExam_Make_Up_Project\TheWarioHop\bin\Debug\net9.0\Content\space_jump.xnb
+c:\Users\esrad\Desktop\FinalExam_Make_Up_Project\TheWarioHop\obj\Debug\net9.0\TheWarioHop.sourcelink.json

@@ -12,10 +12,8 @@ public class Spawn
 
     private Texture2D _enemy1Tex, _enemy2Tex, _enemy3Tex;
     private float _spawnTimer;
-
     private float _spawnInterval = 0.5f;
     private Random _random;
-
     private float _speedMultiplier = 0.6f;
 
     public Spawn()
